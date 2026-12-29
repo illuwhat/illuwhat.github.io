@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8"><title>라운드 밥상 체크</title>
-<meta name="description" content="골프장 이름으로 주변 식당을 찾아보세요. 직접 다녀온 93곳의 조식, 석식, 1인분, 단체석 정보를 모았습니다."><meta property="og:type" content="website"><meta property="og:title" content="라운드 밥상 체크 | 골프장 맛집 찾기"><meta property="og:description" content="골프장 이름으로 주변 식당을 찾아보세요. 직접 다녀온 93곳의 조식, 석식, 1인분, 단체석 정보를 모았습니다."><meta property="og:url" content="https://illuwhat.github.io/">
+<html lang="ko"><head><meta charset="utf-8"><title>잔디밥과 쌀밥 라운드 밥상 체크</title>
+<meta name="description" content="골프장 이름으로 주변 식당을 찾아보세요. 직접 다녀온 93곳의 조식, 석식, 1인분, 단체석 정보를 모았습니다."><meta property="og:type" content="website"><meta property="og:title" content="잔디밥과 쌀밥 라운드 밥상 체크 | 골프장 맛집 찾기"><meta property="og:description" content="골프장 이름으로 주변 식당을 찾아보세요. 직접 다녀온 93곳의 조식, 석식, 1인분, 단체석 정보를 모았습니다."><meta property="og:url" content="https://illuwhat.github.io/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
 <style>
@@ -36,8 +36,9 @@ header button[aria-pressed=true]{background:#ffd75e;color:#17211b}
 .wait{border-top:2px solid var(--ink);margin:0;padding:12px 0 0;color:var(--sub)}
 .go{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.go a{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;font-weight:500}.go .blog{background:var(--turf);color:#fff;border-color:var(--turf)}
 .go button{min-height:44px}.find{background:#ffd75e!important;color:#17211b!important;font-weight:700}#n{scroll-margin-top:12px}.man{white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;font:inherit;font-size:14px}.jj{color:var(--no);font-weight:700}.rule{color:var(--sub);font-size:15px;max-width:44em}
+.br{display:block;font-size:.55em;font-weight:700;color:#ffd75e;margin-bottom:8px}
 </style></head><body>
-<header><div class="in"><h1>라운드 밥상 체크</h1><p>직접 다녀온 골프장 주변 식당 93곳을 내 라운드 시간에 맞춰 찾아보세요.</p>
+<header><div class="in"><h1><span class="br">잔디밥과 쌀밥</span> 라운드 밥상 체크</h1><p>직접 다녀온 골프장 주변 식당 93곳을 내 라운드 시간에 맞춰 찾아보세요.</p>
 <form class="ctl" id="f" role="search"><input id="q" type="search" placeholder="골프장이나 식당 이름" aria-label="골프장이나 식당 이름"><button type="submit" class="find">검색</button><select id="r" aria-label="지역"><option value="">전체 지역</option></select></form>
 <div class="ctl" style="margin-top:8px"><button data-f="jj" aria-pressed="false">찐맛집</button><button data-f="b" aria-pressed="false">조식 가능</button><button data-f="d" aria-pressed="false">석식 가능</button><button data-f="one" aria-pressed="false">1인분 가능</button><button data-f="grp" aria-pressed="false">단체석</button><button data-f="blog" aria-pressed="false">블로그 글 있음</button></div></div></header>
 <main class="in"><p id="n" aria-live="polite" style="margin-top:0"></p><div id="list"></div>
